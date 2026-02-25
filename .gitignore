@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Testing
+test_outputs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Examples output
+examples/output/
+
+# draw.io files in test dirs
+tests/**/*.drawio
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

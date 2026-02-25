@@ -1,0 +1,41 @@
+{
+  "name": "consort_flow",
+  "description": "CONSORT flow diagram for randomized controlled trials",
+  "parameters": {
+    "enrollment": {"type": "dict", "description": "Enrollment data with assessed, excluded, randomized"},
+    "arms": {"type": "list", "description": "List of treatment arms"},
+    "theme": {"type": "string", "default": "medical"}
+  },
+  "layout": {
+    "direction": "vertical",
+    "spacing": 80,
+    "start_x": 200,
+    "start_y": 50,
+    "arm_spacing": 250
+  },
+  "box_defaults": {
+    "width": 180,
+    "height": 60
+  },
+  "example": {
+    "enrollment": {
+      "assessed": "Assessed for eligibility (n=500)",
+      "excluded": "Excluded (n=100)",
+      "randomized": "Randomized (n=400)"
+    },
+    "arms": [
+      {
+        "name": "Intervention",
+        "allocated": "Allocated to intervention (n=200)",
+        "received": "Received intervention (n=195)",
+        "analyzed": "Analyzed (n=190)"
+      },
+      {
+        "name": "Control",
+        "allocated": "Allocated to control (n=200)",
+        "received": "Received control (n=198)",
+        "analyzed": "Analyzed (n=195)"
+      }
+    ]
+  }
+}

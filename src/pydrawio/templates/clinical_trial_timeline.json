@@ -1,0 +1,27 @@
+{
+  "name": "clinical_trial_timeline",
+  "description": "Timeline for clinical trial study phases",
+  "parameters": {
+    "phases": {"type": "list", "description": "List of trial phases with sub-items"},
+    "theme": {"type": "string", "default": "medical"}
+  },
+  "layout": {
+    "direction": "horizontal",
+    "spacing": 130,
+    "start_x": 50,
+    "start_y": 80
+  },
+  "box_defaults": {
+    "width": 110,
+    "height": 125
+  },
+  "example": {
+    "phases": [
+      {"label": "ADMISSION", "sub_items": ["Demographics", "Medical History"]},
+      {"label": "SCREENING", "sub_items": ["Lab Tests", "Imaging"]},
+      {"label": "CONSENT", "sub_items": ["Informed Consent", "Randomization"]},
+      {"label": "TREATMENT", "sub_items": ["Intervention", "Monitoring"]},
+      {"label": "FOLLOW-UP", "sub_items": ["Assessment", "Adverse Events"]}
+    ]
+  }
+}
