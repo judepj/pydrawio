@@ -26,6 +26,21 @@ pydrawio is designed so AI coding assistants can generate professional diagrams 
 
 > **Result:** A styled flowchart saved as `ci_cd_pipeline.drawio` — open it in draw.io to view, edit, or export.
 
+## Example Output
+
+<table>
+<tr>
+<td><img src="examples/images/swimlane.png" width="400"/><br/><em>Swimlane — Employee Onboarding</em></td>
+<td><img src="examples/images/org_chart_large.png" width="400"/><br/><em>Organization Chart</em></td>
+</tr>
+<tr>
+<td><img src="examples/images/architecture.png" width="400"/><br/><em>3-Tier Architecture</em></td>
+<td><img src="examples/images/org_chart.png" width="400"/><br/><em>Org Chart (manual construction)</em></td>
+</tr>
+</table>
+
+See [`examples/`](examples/) for the scripts that generated these.
+
 ## Quick Start
 
 ```python
@@ -114,6 +129,8 @@ See the [`examples/`](examples/) directory for runnable scripts:
 | `04_decision_tree.py` | Decision tree template |
 | `05_swimlane_process.py` | Swimlane template |
 | `06_quick_diagram.py` | Minimal `quick_diagram` API |
+| `07_architecture.py` | 3-tier architecture template |
+| `08_large_org_chart.py` | Manual construction with color gradient |
 
 ## API Overview
 
