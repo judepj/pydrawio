@@ -186,7 +186,7 @@ editor.add_health_icon_to_box('box1', 'hospital')
 Contributions are welcome! Please open an issue or submit a pull request.
 
 ```bash
-git clone https://github.com/jsavarirajan/pydrawio.git
+git clone https://github.com/judepj/pydrawio.git
 cd pydrawio
 pip install -e '.[dev]'
 pytest tests/ -v
